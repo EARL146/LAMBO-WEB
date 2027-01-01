@@ -1,0 +1,8 @@
+{
+  "name": "lamboweb-laravel13",
+  "private": true,
+  "scripts": {
+    "dev": "serve.bat",
+    "start": "serve.bat"
+  }
+}

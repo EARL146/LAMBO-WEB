@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lambo Web · Desktop and mobile previews</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f8;color:#15181d;font:16px/1.5 Inter,"Segoe UI",sans-serif}
+main{width:min(1500px,92%);margin:auto;padding:44px 0 80px}
+header,nav{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:16px}
+h1,h2{margin:0;letter-spacing:-.045em;line-height:1.2}
+h1{font-size:clamp(30px,4vw,56px)}
+h2{font-size:clamp(24px,2.2vw,36px)}
+a{color:#1657c8;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+p,figcaption{color:#505864;margin:8px 0;font-size:14px}
+section{margin-top:38px;padding-top:24px;border-top:1px solid #d2d7de}
+.grid{display:grid;grid-template-columns:minmax(0,3.45fr) minmax(240px,1fr);gap:3%;margin-top:16px}
+figure{margin:0}
+img{display:block;width:100%;height:auto;box-shadow:0 2px 15px #15181d0d}
+figure a{cursor:zoom-in;display:block}
+summary{cursor:pointer;font-size:15px;font-weight:600;padding-block:15px}
+details[open] img{margin-top:6px}
+@media(max-width:760px){.grid{display:flex;flex-direction:column-reverse;gap:18px}.grid figure:last-child{width:min(100%,390px);margin:auto}main{padding-top:24px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Lambo Web</h1><nav><a href="#home">Home</a><a href="#dashboard">Dashboard</a><a href="Visitor-pages.html">Visitor screens</a></nav></header>
+<p>Browser screenshots from the local website. Select a screenshot to view it at full size.</p>
+<section id="home">
+<header><h2>Full landing page</h2><a href="http://127.0.0.1:5188/#home">Open local page ↗</a></header>
+
+<div class="grid">
+<figure><figcaption>Desktop · Hero to footer</figcaption><a href="Landing-full.jpg"><img src="Landing-full.jpg" alt="Landing page at desktop width"></a></figure>
+<figure><figcaption>Mobile · Hero to footer</figcaption><a href="Landing-full-mobile.jpg"><img src="Landing-full-mobile.jpg" alt="Landing page at phone width"></a></figure>
+</div>
+<details><summary>Original Figma reference · Hero and featured projects only</summary><a href="Figma-Home.png"><img loading="lazy" src="Figma-Home.png" alt="Figma reference for Landing page"></a></details>
+</section>
+<section id="dashboard">
+<header><h2>Client dashboard</h2><a href="http://127.0.0.1:5188/dashboard">Open local page ↗</a></header>
+<p>The dashboard uses the order in the local system. The Figma reference uses a sample order.</p>
+<div class="grid">
+<figure><figcaption>Desktop · 1440 × 960</figcaption><a href="Dashboard-updated.jpg"><img width="1440" height="1000" src="Dashboard-updated.jpg" alt="Client dashboard at desktop width"></a></figure>
+<figure><figcaption>Mobile · 390 × 844</figcaption><a href="Dashboard-updated-mobile.jpg"><img width="390" height="896" src="Dashboard-updated-mobile.jpg" alt="Client dashboard at phone width"></a></figure>
+</div>
+<details><summary>View desktop Figma reference</summary><a href="Figma-Dashboard.png"><img loading="lazy" src="Figma-Dashboard.png" alt="Figma reference for Client dashboard"></a></details>
+</section>
+</main>
+</body>
+</html>
+

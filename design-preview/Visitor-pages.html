@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lambo Web · Desktop and mobile</title>
+<link rel="stylesheet" href="../public/assets/typography.css">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#171a20;font:500 15px/1.5 Inter,Arial,sans-serif;background:#f4f5f7}
+header{background:#12151b;color:white}nav,.bar,main{width:min(94%,1570px);margin:auto}
+nav,.bar,.brand{display:flex;gap:16px;align-items:center}nav,.bar{flex-wrap:wrap;justify-content:space-between;padding:18px 0}
+nav{gap:8px 24px;justify-content:start;padding:0}.brand{gap:10px;font-weight:800;font-size:14px;letter-spacing:.05em}
+h1{font:750 clamp(24px,3vw,42px)/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:-.05em;margin:0}
+a{color:inherit;text-decoration:none}nav a{padding:12px 0;color:#bec5cd;border-bottom:3px solid transparent}nav a:hover,nav a[aria-current]{border-color:#dbff53;color:white}
+main .bar{padding-block:28px}.open{color:#1555b8}.open:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:minmax(0,3.69fr) minmax(240px,1fr);gap:24px;align-items:start}
+.grid a{display:block;min-width:0}img{display:block;max-width:100%}.grid img{width:100%;border-radius:5px;box-shadow:0 1px 6px #11182712}
+small{display:block;margin-bottom:10px;font-size:14px;color:#565f6c}section{padding-bottom:44px}a:focus-visible{outline:3px solid #237bff;outline-offset:4px}
+@media(max-width:810px){.grid{grid-template-columns:1fr}.grid a:last-child{max-width:390px;margin:auto}nav,.bar,main{width:92%}nav{gap:0 16px;font-size:14px}.bar{padding:14px 0}.bar>span{font-size:13px}}
+nav {gap:0 22px;padding-bottom:8px}nav a{font-size:14px;padding:9px 0}
+@media(max-width:900px){nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0 8px}nav a{font-size:13px;line-height:1.25;align-self:center}header .bar>span{display:none}}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="#home"><img width="40" src="../public/logo.png" alt=""> LAMBO WEB®</a><span>Desktop and mobile previews</span></div>
+<nav aria-label="Screens"><a href="#projects">Projects</a><a href="#list">List view</a><a href="#details">Project details</a><a href="#demo">Live demo</a><a href="#services">Services</a><a href="#customize">Customize</a><a href="#contact">Contact</a><a href="#login">Log in</a><a href="#order-login">Order login</a><a href="#order">Review order</a><a href="#dashboard">Dashboard</a><a href="#builds">My projects</a><a href="#orders">Orders</a><a href="#messages">Messages</a><a href="#home">Full landing page</a></nav></header>
+<main>
+<section id="projects" hidden>
+<div class="bar"><h1>Projects</h1><a class="open" href="http://127.0.0.1:5188/#projects" target="_blank" rel="noopener">Open local site ↗</a></div>
+<div class="grid"><a href="Projects.jpg"><small>Desktop · 1440 px</small><img src="Projects.jpg" alt="Projects on desktop"></a><a href="Projects-mobile.jpg"><small>Mobile · 390 px</small><img src="Projects-mobile.jpg" alt="Projects on a phone"></a></div></section>
+<section id="list" hidden>
+<div class="bar"><h1>List view</h1><a class="open" href="http://127.0.0.1:5188/#projects" target="_blank" rel="noopener">Open local projects ↗</a></div>
+<div class="grid"><a href="Project-list.jpg"><small>Desktop · 1440 px</small><img src="Project-list.jpg" alt="List view on desktop"></a><a href="Project-list-mobile.jpg"><small>Mobile · 390 px</small><img src="Project-list-mobile.jpg" alt="List view on a phone"></a></div></section>
+<section id="details" hidden>
+<div class="bar"><h1>Project details</h1><a class="open" href="http://127.0.0.1:5188/#projects" target="_blank" rel="noopener">Open local projects ↗</a></div>
+<div class="grid"><a href="Details.jpg"><small>Desktop · 1440 px</small><img src="Details.jpg" alt="Project details on desktop"></a><a href="Details-mobile.jpg"><small>Mobile · 390 px</small><img src="Details-mobile.jpg" alt="Project details on a phone"></a></div></section>
+<section id="demo" hidden>
+<div class="bar"><h1>Live demo</h1><a class="open" href="http://127.0.0.1:5188/#demo" target="_blank" rel="noopener">Open local site ↗</a></div>
+<div class="grid"><a href="Demo.jpg"><small>Desktop · 1440 px</small><img src="Demo.jpg" alt="Live demo on desktop"></a><a href="Demo-mobile.jpg"><small>Mobile · 390 px</small><img src="Demo-mobile.jpg" alt="Live demo on a phone"></a></div></section>
+<section id="services" hidden>
+<div class="bar"><h1>Services</h1><a class="open" href="http://127.0.0.1:5188/#services" target="_blank" rel="noopener">Open local site ↗</a></div>
+<div class="grid"><a href="Services.jpg"><small>Desktop · 1440 px</small><img src="Services.jpg" alt="Services on desktop"></a><a href="Services-mobile.jpg"><small>Mobile · 390 px</small><img src="Services-mobile.jpg" alt="Services on a phone"></a></div></section>
+<section id="customize" hidden>
+<div class="bar"><h1>Customize</h1><a class="open" href="http://127.0.0.1:5188/#service/srv-3d-luminex" target="_blank" rel="noopener">Open local site ↗</a></div>
+<div class="grid"><a href="Service-updated.jpg"><small>Desktop · 1440 px</small><img src="Service-updated.jpg" alt="Customize on desktop"></a><a href="Service-updated-mobile.jpg"><small>Mobile · 390 px</small><img src="Service-updated-mobile.jpg" alt="Customize on a phone"></a></div></section>
+<section id="contact" hidden>
+<div class="bar"><h1>Contact</h1><a class="open" href="http://127.0.0.1:5188/#contact" target="_blank" rel="noopener">Open local site ↗</a></div>
+<div class="grid"><a href="Contact.jpg"><small>Desktop · 1440 px</small><img src="Contact.jpg" alt="Contact on desktop"></a><a href="Contact-mobile.jpg"><small>Mobile · 390 px</small><img src="Contact-mobile.jpg" alt="Contact on a phone"></a></div></section>
+<section id="login" hidden>
+<div class="bar"><h1>Log in</h1><a class="open" href="http://127.0.0.1:5188/#login" target="_blank" rel="noopener">Open local site ↗</a></div>
+<div class="grid"><a href="Login.jpg"><small>Desktop · 1440 px</small><img src="Login.jpg" alt="Log in on desktop"></a><a href="Login-mobile.jpg"><small>Mobile · 390 px</small><img src="Login-mobile.jpg" alt="Log in on a phone"></a></div></section>
+<section id="order-login" hidden>
+<div class="bar"><h1>Order login</h1><a class="open" href="http://127.0.0.1:5188/#projects" target="_blank" rel="noopener">Open local projects ↗</a></div>
+<div class="grid"><a href="Order-login.jpg"><small>Desktop · 1440 px</small><img src="Order-login.jpg" alt="Order login on desktop"></a><a href="Order-login-mobile.jpg"><small>Mobile · 390 px</small><img src="Order-login-mobile.jpg" alt="Order login on a phone"></a></div></section>
+<section id="order" hidden>
+<div class="bar"><h1>Review order</h1><a class="open" href="http://127.0.0.1:5188/#projects" target="_blank" rel="noopener">Open local projects ↗</a></div>
+<div class="grid"><a href="Review.jpg"><small>Desktop · 1440 px</small><img src="Review.jpg" alt="Review order on desktop"></a><a href="Review-mobile.jpg"><small>Mobile · 390 px</small><img src="Review-mobile.jpg" alt="Review order on a phone"></a></div></section>
+<section id="dashboard" hidden>
+<div class="bar"><h1>Dashboard</h1><a class="open" href="http://127.0.0.1:5188/#dashboard" target="_blank" rel="noopener">Open local site ↗</a></div>
+<div class="grid"><a href="Dashboard-updated.jpg"><small>Desktop · 1440 px</small><img src="Dashboard-updated.jpg" alt="Dashboard on desktop"></a><a href="Dashboard-updated-mobile.jpg"><small>Mobile · 390 px</small><img src="Dashboard-updated-mobile.jpg" alt="Dashboard on a phone"></a></div></section>
+<section id="builds" hidden>
+<div class="bar"><h1>My projects</h1><a class="open" href="http://127.0.0.1:5188/#dashboard" target="_blank" rel="noopener">Open local dashboard ↗</a></div>
+<div class="grid"><a href="Builds-updated.jpg"><small>Desktop · 1440 px</small><img src="Builds-updated.jpg" alt="My projects on desktop"></a><a href="Builds-updated-mobile.jpg"><small>Mobile · 390 px</small><img src="Builds-updated-mobile.jpg" alt="My projects on a phone"></a></div></section>
+<section id="orders" hidden>
+<div class="bar"><h1>Orders</h1><a class="open" href="http://127.0.0.1:5188/#dashboard" target="_blank" rel="noopener">Open local dashboard ↗</a></div>
+<div class="grid"><a href="Orders-updated.jpg"><small>Desktop · 1440 px</small><img src="Orders-updated.jpg" alt="Orders on desktop"></a><a href="Orders-updated-mobile.jpg"><small>Mobile · 390 px</small><img src="Orders-updated-mobile.jpg" alt="Orders on a phone"></a></div></section>
+<section id="messages" hidden>
+<div class="bar"><h1>Messages</h1><a class="open" href="http://127.0.0.1:5188/#dashboard" target="_blank" rel="noopener">Open local dashboard ↗</a></div>
+<div class="grid"><a href="Messages-updated.jpg"><small>Desktop · 1440 px</small><img src="Messages-updated.jpg" alt="Messages on desktop"></a><a href="Messages-updated-mobile.jpg"><small>Mobile · 390 px</small><img src="Messages-updated-mobile.jpg" alt="Messages on a phone"></a></div></section>
+<section id="home" hidden>
+<div class="bar"><h1>Full landing page</h1><a class="open" href="http://127.0.0.1:5188/#home" target="_blank" rel="noopener">Open local site ↗</a></div>
+<div class="grid"><a href="Landing-full.jpg"><small>Desktop · 1440 px</small><img src="Landing-full.jpg" alt="Full landing page on desktop"></a><a href="Landing-full-mobile.jpg"><small>Mobile · 390 px</small><img src="Landing-full-mobile.jpg" alt="Full landing page on a phone"></a></div></section>
+</main>
+<script>
+function show(){
+ const screens=[...document.querySelectorAll("section")];
+ const active=screens.find(s=>s.id===location.hash.slice(1))||screens[0];
+ screens.forEach(s=>s.hidden=s!==active);
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+active.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);
+show();
+</script>
+</body></html>

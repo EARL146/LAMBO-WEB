@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FEFCE8"/><stop offset="100%" stop-color="#FDE68A"/></linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <circle cx="128" cy="128" r="96" fill="#FFFFFF" opacity="0.45"/>
+  <!-- Cute Happy Stick-Figure Character Sticker -->
+  <circle cx="128" cy="94" r="44" fill="#FFFFFF" stroke="#0F172A" stroke-width="9"/>
+  <!-- Eyes -->
+  <circle cx="113" cy="88" r="6" fill="#0F172A"/>
+  <circle cx="143" cy="88" r="6" fill="#0F172A"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="101" cy="100" rx="7" ry="4.5" fill="#FDA4AF"/>
+  <ellipse cx="155" cy="100" rx="7" ry="4.5" fill="#FDA4AF"/>
+  <!-- Smile -->
+  <path d="M113 105 Q128 120 143 105" fill="none" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+  <!-- Stick body & waving arms -->
+  <line x1="128" y1="138" x2="128" y2="196" stroke="#0F172A" stroke-width="9" stroke-linecap="round"/>
+  <path d="M128 156 Q96 156 76 132" fill="none" stroke="#0F172A" stroke-width="9" stroke-linecap="round"/>
+  <path d="M128 156 Q160 156 180 132" fill="none" stroke="#0F172A" stroke-width="9" stroke-linecap="round"/>
+  <line x1="128" y1="196" x2="100" y2="230" stroke="#0F172A" stroke-width="9" stroke-linecap="round"/>
+  <line x1="128" y1="196" x2="156" y2="230" stroke="#0F172A" stroke-width="9" stroke-linecap="round"/>
+  <!-- Little blue tie/accent -->
+  <polygon points="128,144 120,162 128,176 136,162" fill="#2563EB"/>
+</svg>
